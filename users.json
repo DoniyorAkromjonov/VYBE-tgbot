@@ -1,0 +1,43 @@
+[
+  {
+    "telegram_id": 6894361377,
+    "username": "rreeyydd",
+    "telegram_first_name": "աɛʀȶʏզզ",
+    "chosen_name": "Дониёр",
+    "language": "ru",
+    "genre": "Rap",
+    "artists": [
+      "Kendrick Lamar",
+      "J. Cole",
+      "Future",
+      "Travis Scott",
+      "Drake",
+      "A$AP Rocky",
+      "Central Cee",
+      "Lil Wayne"
+    ],
+    "registration_date": "2026-07-24 07:21"
+  },
+  {
+    "telegram_id": 8338455554,
+    "username": "S1MPLE_reaction",
+    "telegram_first_name": ".",
+    "chosen_name": "Coffeeman",
+    "language": "ru",
+    "genre": "Rap",
+    "artists": [
+      "Kendrick Lamar",
+      "J. Cole",
+      "Drake",
+      "Travis Scott",
+      "Kanye West",
+      "MF DOOM",
+      "Tyler, The Creator",
+      "A$AP Rocky",
+      "Central Cee",
+      "Future",
+      "Lil Wayne"
+    ],
+    "registration_date": "2026-07-24 07:23"
+  }
+]
